@@ -184,56 +184,41 @@ h3 {
 }
 
 
-/* ========== TRAIL GUIDE PAGE ========== */
+/* ========== TRAILS PAGE ========== */
 
-.section-title {
-  font-size: 48px;
-  margin-bottom: 30px;
-}
-
-/* ---------- banner ---------- */
+/* banner */
 .trails-banner {
   margin: 0 20px;
-  min-height: 420px;
+  height: 400px;
   background-color: #1e2710;
   background-image: url("../images/green-lines.avif");
-  background-repeat: no-repeat;
-  background-position: bottom left;
   background-size: cover;
+  background-position: bottom left;
   color: #f4efe2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
   text-align: center;
-  padding: 50px 20px;
+  padding-top: 120px;
 }
 
 .trails-banner h1 {
-  font-size: 90px;
+  font-size: 80px;
   margin-bottom: 20px;
 }
 
 .trails-banner p {
-  width: 560px;
   font-size: 16px;
 }
 
-/* ---------- numbers ---------- */
+/* numbers */
 .stats {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   padding: 60px 0;
   border-bottom: 1px solid #1e2710;
-}
-
-.stat {
-  width: 25%;
   text-align: center;
 }
 
 .stat h2 {
-  font-size: 56px;
+  font-size: 50px;
   color: #6e5ad6;
 }
 
@@ -241,246 +226,85 @@ h3 {
   font-size: 14px;
 }
 
-/* ---------- trails + filter ---------- */
+/* trails */
 .trails {
   padding: 80px 0;
 }
 
-/* hide the radio buttons */
-.filter-radio {
-  display: none;
-}
-
-.filters {
-  display: flex;
-  gap: 10px;
+.trails h2 {
+  font-size: 48px;
   margin-bottom: 40px;
 }
 
-.filters label {
-  border: 1px solid #1e2710;
-  padding: 10px 26px;
-  font-size: 14px;
-  cursor: pointer;
-}
-
-.filters label:hover {
-  background-color: #e3dbc4;
-}
-
-/* active filter button = dark green */
-#f-all:checked ~ .filters label[for="f-all"],
-#f-easy:checked ~ .filters label[for="f-easy"],
-#f-medium:checked ~ .filters label[for="f-medium"],
-#f-hard:checked ~ .filters label[for="f-hard"] {
-  background-color: #1e2710;
-  color: #f4efe2;
-}
-
-/* the filter: hide the trails that do not match */
-#f-easy:checked ~ .trail-grid .medium,
-#f-easy:checked ~ .trail-grid .hard,
-#f-medium:checked ~ .trail-grid .easy,
-#f-medium:checked ~ .trail-grid .hard,
-#f-hard:checked ~ .trail-grid .easy,
-#f-hard:checked ~ .trail-grid .medium {
-  display: none;
-}
-
-.trail-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+.trail-cards {
+  display: flex;
+  flex-wrap: wrap;
   gap: 25px;
 }
 
 .trail {
+  width: 31%;
   background-color: #ffffff;
-  border: 1px solid #e3dbc4;
-  transition: 0.3s;
-}
-
-.trail:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(30, 39, 16, 0.15);
+  padding-bottom: 25px;
 }
 
 .trail img {
   width: 100%;
   height: 230px;
   object-fit: cover;
-}
-
-.trail-text {
-  padding: 25px;
-}
-
-.badge {
-  display: inline-block;
-  padding: 4px 12px;
-  font-size: 12px;
-  border-radius: 20px;
-  margin-bottom: 12px;
-}
-
-.badge-easy {
-  background-color: #dfe8cf;
-}
-
-.badge-medium {
-  background-color: #f3dfb0;
-}
-
-.badge-hard {
-  background-color: #f0c7bd;
-}
-
-.trail h3 {
-  font-size: 26px;
-  margin-bottom: 12px;
-}
-
-.trail-info {
-  display: flex;
-  gap: 18px;
-  list-style: none;
-  font-size: 13px;
-  margin-bottom: 12px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid #e3dbc4;
-}
-
-.trail-text p {
-  font-size: 14px;
-}
-
-/* ---------- compare table ---------- */
-.compare {
-  background-color: #1e2710;
-  color: #f4efe2;
-  margin: 0 20px;
-  padding: 80px 0;
-}
-
-/* lets the table scroll left/right on small phones */
-.table-box {
-  overflow-x: auto;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  min-width: 600px;
-}
-
-th,
-td {
-  padding: 16px;
-  text-align: center;
-  border-bottom: 1px solid rgba(244, 239, 226, 0.25);
-  font-size: 15px;
-}
-
-th {
-  font-family: Georgia, serif;
-  font-weight: normal;
-  font-size: 22px;
-}
-
-td:first-child {
-  text-align: left;
-}
-
-/* the highlighted column */
-.popular {
-  background-color: rgba(110, 90, 214, 0.25);
-}
-
-th.popular span {
-  display: block;
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  color: #c9c0f5;
-  margin-top: 4px;
-}
-
-/* ---------- packing list + FAQ ---------- */
-.help {
-  display: flex;
-  gap: 80px;
-  padding: 80px 0;
-}
-
-.packing {
-  width: 40%;
-}
-
-.faq {
-  width: 60%;
-}
-
-.packing-text {
-  font-size: 14px;
   margin-bottom: 20px;
 }
 
-.check {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 0;
-  border-bottom: 1px solid #e3dbc4;
-  cursor: pointer;
-}
-
-.check input {
-  width: 18px;
-  height: 18px;
-  accent-color: #1e2710;
-}
-
-/* ticked item = crossed out and grey */
-.check input:checked + span {
-  text-decoration: line-through;
-  color: #9a9a8a;
-}
-
-.faq details {
-  border-bottom: 1px solid #1e2710;
-  padding: 18px 0;
-}
-
-.faq summary {
-  font-family: Georgia, serif;
-  font-size: 20px;
-  cursor: pointer;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-}
-
-/* hide the default arrow in Chrome/Safari */
-.faq summary::-webkit-details-marker {
-  display: none;
-}
-
-/* plus sign, becomes minus when open */
-.faq summary::after {
-  content: "+";
+.trail h3 {
   font-size: 24px;
+  padding: 0 20px;
+  margin-bottom: 5px;
 }
 
-.faq details[open] summary::after {
-  content: "\2212";
-}
-
-.faq details p {
+.trail p {
   font-size: 14px;
-  margin-top: 12px;
+  padding: 0 20px;
 }
 
-/* ---------- call to action ---------- */
-.cta {
+.trail-info {
+  color: #6e5ad6;
+  margin-bottom: 10px;
+}
+
+/* what to pack */
+.pack {
+  background-color: #1e2710;
+  color: #f4efe2;
   margin: 0 20px;
+  padding: 70px 0;
+}
+
+.pack-box {
+  display: flex;
+  gap: 60px;
+}
+
+.pack h2 {
+  font-size: 48px;
+  width: 35%;
+}
+
+.pack ul {
+  width: 65%;
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.pack li {
+  width: 50%;
+  padding: 12px 0;
+  border-bottom: 1px solid #f4efe2;
+}
+
+/* book now box */
+.cta {
+  margin: 80px 20px 0;
   background-color: #e3dbc4;
   text-align: center;
   padding: 70px 20px;
@@ -488,64 +312,53 @@ th.popular span {
 
 .cta h2 {
   font-size: 44px;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .cta p {
   margin-bottom: 25px;
 }
 
-/* ---------- trail guide - tablet ---------- */
+/* trails - tablet */
 @media (max-width: 1000px) {
-  .trail-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .help {
-    flex-direction: column;
-    gap: 50px;
-  }
-
-  .packing,
-  .faq {
-    width: 100%;
+  .trail {
+    width: 47%;
   }
 }
 
-/* ---------- trail guide - phone ---------- */
+/* trails - phone */
 @media (max-width: 768px) {
+  .trails-banner {
+    height: 320px;
+    padding: 90px 20px 0;
+  }
+
   .trails-banner h1 {
-    font-size: 52px;
+    font-size: 50px;
   }
 
-  .trails-banner p {
-    width: 100%;
-  }
-
-  .section-title,
+  .trails h2,
+  .pack h2,
   .cta h2 {
     font-size: 34px;
   }
 
-  .stats {
-    flex-wrap: wrap;
-    row-gap: 30px;
-  }
-
-  .stat {
-    width: 50%;
-  }
-
   .stat h2 {
-    font-size: 40px;
+    font-size: 36px;
   }
 
-  .filters {
-    flex-wrap: wrap;
+  .trail {
+    width: 100%;
   }
 
-  .trail-grid {
-    grid-template-columns: 1fr;
+  .pack-box {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .pack h2,
+  .pack ul {
+    width: 100%;
   }
 }
 

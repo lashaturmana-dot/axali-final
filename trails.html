@@ -26,21 +26,15 @@
     </nav>
   </header>
 
-  <!-- ===== BANNER ===== -->
   <section class="trails-banner">
     <h1>Trail Guide</h1>
-    <p>Find the perfect trail for you. Filter by difficulty, compare our tours, check what to pack and read the answers to the most common questions.</p>
+    <p>These are our favourite trails. Pick one you like and come hiking with us!</p>
   </section>
 
-  <!-- ===== NUMBERS ===== -->
   <section class="stats container">
     <div class="stat">
-      <h2>12</h2>
+      <h2>6</h2>
       <p>Trails</p>
-    </div>
-    <div class="stat">
-      <h2>3</h2>
-      <p>Difficulty levels</p>
     </div>
     <div class="stat">
       <h2>5,000+</h2>
@@ -52,230 +46,70 @@
     </div>
   </section>
 
-  <!-- ===== TRAILS WITH FILTER (CSS only) ===== -->
   <section class="trails container">
-    <h2 class="section-title">Our Trails</h2>
+    <h2>Our Trails</h2>
 
-    <!-- hidden radio buttons for the filter -->
-    <input type="radio" name="filter" id="f-all" class="filter-radio" checked>
-    <input type="radio" name="filter" id="f-easy" class="filter-radio">
-    <input type="radio" name="filter" id="f-medium" class="filter-radio">
-    <input type="radio" name="filter" id="f-hard" class="filter-radio">
-
-    <!-- filter buttons -->
-    <div class="filters">
-      <label for="f-all">All</label>
-      <label for="f-easy">Easy</label>
-      <label for="f-medium">Medium</label>
-      <label for="f-hard">Hard</label>
-    </div>
-
-    <div class="trail-grid">
-      <div class="trail easy">
+    <div class="trail-cards">
+      <div class="trail">
         <img src="images/trail-1.jpg" alt="Canyon Loop">
-        <div class="trail-text">
-          <span class="badge badge-easy">Easy</span>
-          <h3>Canyon Loop</h3>
-          <ul class="trail-info">
-            <li>&#128207; 5 km</li>
-            <li>&#9201; 2 hr</li>
-            <li>&#9968; 150 m</li>
-          </ul>
-          <p>A flat and shady walk along the canyon floor. Great for families and first-time hikers.</p>
-        </div>
+        <h3>Canyon Loop</h3>
+        <p class="trail-info">5 km &middot; 2 hours</p>
+        <p>A flat and shady walk along the canyon. Great for families.</p>
       </div>
 
-      <div class="trail easy">
+      <div class="trail">
         <img src="images/trail-2.jpg" alt="Sunset Ridge">
-        <div class="trail-text">
-          <span class="badge badge-easy">Easy</span>
-          <h3>Sunset Ridge</h3>
-          <ul class="trail-info">
-            <li>&#128207; 4 km</li>
-            <li>&#9201; 2 hr</li>
-            <li>&#9968; 200 m</li>
-          </ul>
-          <p>A short climb to the best sunset view in the valley. Used on our Sunset hike.</p>
-        </div>
+        <h3>Sunset Ridge</h3>
+        <p class="trail-info">4 km &middot; 2 hours</p>
+        <p>A short walk to the best sunset view in the valley.</p>
       </div>
 
-      <div class="trail medium">
-        <img src="images/trail-3.jpg" alt="Pine Forest Trail">
-        <div class="trail-text">
-          <span class="badge badge-medium">Medium</span>
-          <h3>Pine Forest Trail</h3>
-          <ul class="trail-info">
-            <li>&#128207; 9 km</li>
-            <li>&#9201; 4 hr</li>
-            <li>&#9968; 400 m</li>
-          </ul>
-          <p>Through a quiet pine forest up to a lake. Used on our Half day hike.</p>
-        </div>
+      <div class="trail">
+        <img src="images/trail-3.jpg" alt="Pine Forest">
+        <h3>Pine Forest</h3>
+        <p class="trail-info">9 km &middot; 4 hours</p>
+        <p>A quiet forest path that ends at a beautiful lake.</p>
       </div>
 
-      <div class="trail medium">
+      <div class="trail">
         <img src="images/trail-4.jpg" alt="Waterfall Path">
-        <div class="trail-text">
-          <span class="badge badge-medium">Medium</span>
-          <h3>Waterfall Path</h3>
-          <ul class="trail-info">
-            <li>&#128207; 8 km</li>
-            <li>&#9201; 3.5 hr</li>
-            <li>&#9968; 350 m</li>
-          </ul>
-          <p>Rocky steps and wooden bridges lead to a 30 meter waterfall.</p>
-        </div>
+        <h3>Waterfall Path</h3>
+        <p class="trail-info">8 km &middot; 3.5 hours</p>
+        <p>Wooden bridges and rocky steps lead to a big waterfall.</p>
       </div>
 
-      <div class="trail hard">
+      <div class="trail">
         <img src="images/trail-5.jpg" alt="Summit Trail">
-        <div class="trail-text">
-          <span class="badge badge-hard">Hard</span>
-          <h3>Summit Trail</h3>
-          <ul class="trail-info">
-            <li>&#128207; 18 km</li>
-            <li>&#9201; 8 hr</li>
-            <li>&#9968; 1,200 m</li>
-          </ul>
-          <p>Our biggest challenge, all the way to the top. Used on our Full day hike.</p>
-        </div>
+        <h3>Summit Trail</h3>
+        <p class="trail-info">18 km &middot; 8 hours</p>
+        <p>Our longest hike, all the way to the top of the mountain.</p>
       </div>
 
-      <div class="trail hard">
+      <div class="trail">
         <img src="images/trail-6.jpg" alt="Eagle Pass">
-        <div class="trail-text">
-          <span class="badge badge-hard">Hard</span>
-          <h3>Eagle Pass</h3>
-          <ul class="trail-info">
-            <li>&#128207; 15 km</li>
-            <li>&#9201; 7 hr</li>
-            <li>&#9968; 1,000 m</li>
-          </ul>
-          <p>A steep mountain pass with amazing views. For experienced hikers only.</p>
-        </div>
+        <h3>Eagle Pass</h3>
+        <p class="trail-info">15 km &middot; 7 hours</p>
+        <p>A mountain pass with amazing views over the whole valley.</p>
       </div>
     </div>
   </section>
 
-  <!-- ===== COMPARE TOURS TABLE ===== -->
-  <section class="compare">
-    <div class="container">
-      <h2 class="section-title">Compare Our Tours</h2>
-
-      <div class="table-box">
-        <table>
-          <thead>
-            <tr>
-              <th></th>
-              <th>Sunset hike</th>
-              <th class="popular">Half day hike <span>Most popular</span></th>
-              <th>Full day hike</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Price</td>
-              <td>$40</td>
-              <td class="popular">$60</td>
-              <td>$100</td>
-            </tr>
-            <tr>
-              <td>Duration</td>
-              <td>2 hr</td>
-              <td class="popular">4 hr</td>
-              <td>8 hr</td>
-            </tr>
-            <tr>
-              <td>Difficulty</td>
-              <td>Easy</td>
-              <td class="popular">Medium</td>
-              <td>Hard</td>
-            </tr>
-            <tr>
-              <td>Professional guide</td>
-              <td>&#10003;</td>
-              <td class="popular">&#10003;</td>
-              <td>&#10003;</td>
-            </tr>
-            <tr>
-              <td>Snacks &amp; water</td>
-              <td>&#10003;</td>
-              <td class="popular">&#10003;</td>
-              <td>&#10003;</td>
-            </tr>
-            <tr>
-              <td>Hot lunch</td>
-              <td>&mdash;</td>
-              <td class="popular">&mdash;</td>
-              <td>&#10003;</td>
-            </tr>
-            <tr>
-              <td>Head torch</td>
-              <td>&#10003;</td>
-              <td class="popular">&mdash;</td>
-              <td>&#10003;</td>
-            </tr>
-            <tr>
-              <td></td>
-              <td><a href="book-sunset-hike.html" class="btn-border-white">Book</a></td>
-              <td class="popular"><a href="book-half-day-hike.html" class="btn">Book</a></td>
-              <td><a href="book-full-day-hike.html" class="btn-border-white">Book</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+  <section class="pack">
+    <div class="container pack-box">
+      <h2>What to Pack</h2>
+      <ul>
+        <li>Hiking boots</li>
+        <li>Backpack</li>
+        <li>Water bottle</li>
+        <li>Rain jacket</li>
+        <li>Sun cream and hat</li>
+        <li>Warm jacket</li>
+        <li>Snacks</li>
+        <li>Phone</li>
+      </ul>
     </div>
   </section>
 
-  <!-- ===== PACKING LIST + FAQ ===== -->
-  <section class="help container">
-
-    <!-- packing checklist (click to tick) -->
-    <div class="packing">
-      <h2 class="section-title">What to Pack</h2>
-      <p class="packing-text">Tick the things you already have:</p>
-      <label class="check"><input type="checkbox"><span>Hiking boots</span></label>
-      <label class="check"><input type="checkbox"><span>Backpack (20&ndash;30 L)</span></label>
-      <label class="check"><input type="checkbox"><span>Water bottle (1.5 L)</span></label>
-      <label class="check"><input type="checkbox"><span>Rain jacket</span></label>
-      <label class="check"><input type="checkbox"><span>Sun cream and hat</span></label>
-      <label class="check"><input type="checkbox"><span>Warm layer</span></label>
-      <label class="check"><input type="checkbox"><span>Phone and power bank</span></label>
-      <label class="check"><input type="checkbox"><span>Personal medicine</span></label>
-    </div>
-
-    <!-- FAQ (opens and closes with <details>) -->
-    <div class="faq">
-      <h2 class="section-title">FAQ</h2>
-
-      <details>
-        <summary>Do I need hiking experience?</summary>
-        <p>No. Our Easy and Medium trails are great for beginners. For Hard trails we recommend some hiking experience.</p>
-      </details>
-
-      <details>
-        <summary>What happens if it rains?</summary>
-        <p>Light rain is part of the adventure! In bad weather we move your tour to another day or give you a full refund.</p>
-      </details>
-
-      <details>
-        <summary>Can children join?</summary>
-        <p>Yes, children from 8 years old can join Easy trails with a parent.</p>
-      </details>
-
-      <details>
-        <summary>Are dogs allowed?</summary>
-        <p>Dogs on a leash are welcome on the Canyon Loop and Pine Forest Trail.</p>
-      </details>
-
-      <details>
-        <summary>How do I cancel my booking?</summary>
-        <p>Contact us at least 24 hours before the tour and we will give you a full refund.</p>
-      </details>
-    </div>
-  </section>
-
-  <!-- ===== CALL TO ACTION ===== -->
   <section class="cta">
     <h2>Ready for your next adventure?</h2>
     <p>Choose a tour, pick a date and we will see you on the trail.</p>
