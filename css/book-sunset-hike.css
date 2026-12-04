@@ -1,0 +1,510 @@
+/* css for book-sunset-hike.html */
+
+/* ---------- reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  background-color: #f4efe2;
+  color: #1e2710;
+  line-height: 1.6;
+}
+
+a {
+  color: #1e2710;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  /* sand color shows until you add the photo */
+  background-color: #e3dbc4;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-block;
+  background-color: #6e5ad6;
+  color: #f4efe2;
+  padding: 12px 28px;
+  font-size: 14px;
+  border: none;
+}
+
+.btn:hover {
+  background-color: #5a47c2;
+}
+
+.btn-border {
+  display: inline-block;
+  border: 1px solid #1e2710;
+  padding: 11px 26px;
+  font-size: 14px;
+}
+
+.btn-border:hover {
+  background-color: #1e2710;
+  color: #f4efe2;
+}
+
+.btn-border-white {
+  display: inline-block;
+  border: 1px solid #f4efe2;
+  color: #f4efe2;
+  padding: 11px 26px;
+  font-size: 14px;
+}
+
+.btn-border-white:hover {
+  background-color: #f4efe2;
+  color: #1e2710;
+}
+
+/* ---------- header ---------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 30px;
+}
+
+.logo span {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  background-color: #e3dbc4;
+}
+
+.menu a {
+  padding: 14px 14px;
+  font-size: 13px;
+}
+
+.menu a:hover {
+  color: #6e5ad6;
+}
+
+.menu .active {
+  text-decoration: underline;
+}
+
+.menu .btn {
+  color: #f4efe2;
+  padding: 14px 28px;
+}
+
+.menu .btn:hover {
+  color: #f4efe2;
+}
+
+/* ---------- footer ---------- */
+.footer {
+  background-color: #e3dbc4;
+  padding: 50px 0 25px;
+  margin-top: 100px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+
+.footer-text {
+  width: 300px;
+  font-size: 13px;
+}
+
+.footer-links a {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.footer-links a:hover {
+  color: #6e5ad6;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-family: Georgia, serif;
+  font-size: 12px;
+}
+
+.footer-bottom a {
+  text-decoration: underline;
+  margin-right: 25px;
+}
+
+/* ---------- phone ---------- */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+
+/* ========== BOOKING PAGE (calendar) ========== */
+
+.booking {
+  display: flex;
+  gap: 60px;
+  padding-top: 60px;
+}
+
+.booking-left {
+  width: 65%;
+}
+
+.booking-right {
+  width: 35%;
+}
+
+/* titles with a line under them */
+.booking-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1e2710;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+}
+
+.booking-title h1,
+.booking-title h2 {
+  font-size: 24px;
+}
+
+.booking-title select {
+  border: none;
+  background-color: transparent;
+  font-size: 14px;
+  color: #1e2710;
+}
+
+.booking-columns {
+  display: flex;
+  gap: 50px;
+}
+
+/* ---------- calendar ---------- */
+.calendar {
+  width: 50%;
+}
+
+.month {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  margin-bottom: 25px;
+  font-size: 17px;
+}
+
+.month a {
+  font-size: 22px;
+  padding: 0 10px;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  row-gap: 10px;
+}
+
+.day-name {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+/* hide the radio buttons, we only show the labels */
+.days input,
+.times input {
+  display: none;
+}
+
+/* every day is a box 50px high */
+.days span,
+.days label {
+  height: 50px;
+  line-height: 46px;
+  font-size: 17px;
+}
+
+/* past days - grey */
+.days .past {
+  color: #b5b5b5;
+}
+
+/* available days - with a small dot under the number */
+.days label {
+  cursor: pointer;
+  position: relative;
+  color: #3c4a2f;
+}
+
+.days label::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  width: 4px;
+  height: 4px;
+  margin-left: -2px;
+  border-radius: 50%;
+  background-color: #1e2710;
+}
+
+.days label:hover {
+  background-color: #e3dbc4;
+}
+
+/* selected day - dark green box */
+.days input:checked + label {
+  background-color: #1e2710;
+  color: #f4efe2;
+}
+
+.days input:checked + label::after {
+  background-color: #f4efe2;
+}
+
+/* ---------- times ---------- */
+.times-box {
+  width: 50%;
+}
+
+.times-box h3 {
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.times {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.times label {
+  display: block;
+  border: 1px solid #1e2710;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.times label:hover {
+  background-color: #e3dbc4;
+}
+
+/* selected time - dark green */
+.times input:checked + label {
+  background-color: #1e2710;
+  color: #f4efe2;
+}
+
+/* ---------- service details ---------- */
+.service-name {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.more-details {
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+.more-details summary {
+  cursor: pointer;
+}
+
+.more-details p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.next-btn {
+  display: block;
+  width: 100%;
+  background-color: #1e2710;
+  color: #f4efe2;
+  border: none;
+  padding: 14px;
+  font-size: 17px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.next-btn:hover {
+  background-color: #6e5ad6;
+}
+
+/* booking - tablet */
+@media (max-width: 1000px) {
+  .booking,
+  .booking-columns {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .booking-left,
+  .booking-right,
+  .calendar,
+  .times-box {
+    width: 100%;
+  }
+}
+
+/* booking - phone */
+@media (max-width: 768px) {
+  .booking-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .month {
+    padding: 0;
+  }
+
+  .days span,
+  .days label {
+    font-size: 15px;
+  }
+}
+
+/* ---------- burger menu (CSS only, no JavaScript) ---------- */
+/* how it works: the checkbox is hidden. clicking the label (3 lines)
+   checks the checkbox, and ":checked ~ .menu" shows the menu */
+
+.burger-check {
+  display: none;
+}
+
+.burger {
+  display: none;
+  width: 34px;
+  height: 26px;
+  position: relative;
+  cursor: pointer;
+}
+
+.burger span {
+  display: block;
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #1e2710;
+  transition: 0.3s;
+}
+
+.burger span:nth-child(1) {
+  top: 0;
+}
+
+.burger span:nth-child(2) {
+  top: 11px;
+}
+
+.burger span:nth-child(3) {
+  top: 22px;
+}
+
+/* when menu is open, the 3 lines become an X */
+.burger-check:checked + .burger span:nth-child(1) {
+  top: 11px;
+  transform: rotate(45deg);
+}
+
+.burger-check:checked + .burger span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-check:checked + .burger span:nth-child(3) {
+  top: 11px;
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+  .header {
+    position: relative;
+    flex-direction: row;
+    gap: 0;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  /* menu is hidden on phone */
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    padding: 10px 0 20px;
+    z-index: 100;
+  }
+
+  .menu a {
+    padding: 14px;
+    border-bottom: 1px solid #f4efe2;
+  }
+
+  .menu .btn {
+    margin: 15px 20px 0;
+  }
+
+  /* checkbox checked = show the menu */
+  .burger-check:checked ~ .menu {
+    display: flex;
+  }
+}

@@ -506,3 +506,96 @@ h3 {
     width: 47%;
   }
 }
+
+/* ---------- burger menu (CSS only, no JavaScript) ---------- */
+/* how it works: the checkbox is hidden. clicking the label (3 lines)
+   checks the checkbox, and ":checked ~ .menu" shows the menu */
+
+.burger-check {
+  display: none;
+}
+
+.burger {
+  display: none;
+  width: 34px;
+  height: 26px;
+  position: relative;
+  cursor: pointer;
+}
+
+.burger span {
+  display: block;
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #1e2710;
+  transition: 0.3s;
+}
+
+.burger span:nth-child(1) {
+  top: 0;
+}
+
+.burger span:nth-child(2) {
+  top: 11px;
+}
+
+.burger span:nth-child(3) {
+  top: 22px;
+}
+
+/* when menu is open, the 3 lines become an X */
+.burger-check:checked + .burger span:nth-child(1) {
+  top: 11px;
+  transform: rotate(45deg);
+}
+
+.burger-check:checked + .burger span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-check:checked + .burger span:nth-child(3) {
+  top: 11px;
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+  .header {
+    position: relative;
+    flex-direction: row;
+    gap: 0;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  /* menu is hidden on phone */
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    padding: 10px 0 20px;
+    z-index: 100;
+  }
+
+  .menu a {
+    padding: 14px;
+    border-bottom: 1px solid #f4efe2;
+  }
+
+  .menu .btn {
+    margin: 15px 20px 0;
+  }
+
+  /* checkbox checked = show the menu */
+  .burger-check:checked ~ .menu {
+    display: flex;
+  }
+}

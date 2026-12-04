@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trail Guide | Trailz</title>
+  <link rel="stylesheet" href="css/trails.css">
+</head>
+<body>
+
+  <!-- header -->
+  <header class="header">
+    <a href="index.html" class="logo">Trailz <span>Hiking Tours</span></a>
+    <!-- burger menu button (phone only) -->
+    <input type="checkbox" id="burger" class="burger-check">
+    <label for="burger" class="burger"><span></span><span></span><span></span></label>
+
+    <nav class="menu">
+      <a href="tours.html">Tours</a>
+      <a href="trails.html" class="active">Trails</a>
+      <a href="news.html">News</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="login.html">Log In</a>
+      <a href="tours.html" class="btn">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- ===== BANNER ===== -->
+  <section class="trails-banner">
+    <h1>Trail Guide</h1>
+    <p>Find the perfect trail for you. Filter by difficulty, compare our tours, check what to pack and read the answers to the most common questions.</p>
+  </section>
+
+  <!-- ===== NUMBERS ===== -->
+  <section class="stats container">
+    <div class="stat">
+      <h2>12</h2>
+      <p>Trails</p>
+    </div>
+    <div class="stat">
+      <h2>3</h2>
+      <p>Difficulty levels</p>
+    </div>
+    <div class="stat">
+      <h2>5,000+</h2>
+      <p>Happy hikers</p>
+    </div>
+    <div class="stat">
+      <h2>10</h2>
+      <p>Years of experience</p>
+    </div>
+  </section>
+
+  <!-- ===== TRAILS WITH FILTER (CSS only) ===== -->
+  <section class="trails container">
+    <h2 class="section-title">Our Trails</h2>
+
+    <!-- hidden radio buttons for the filter -->
+    <input type="radio" name="filter" id="f-all" class="filter-radio" checked>
+    <input type="radio" name="filter" id="f-easy" class="filter-radio">
+    <input type="radio" name="filter" id="f-medium" class="filter-radio">
+    <input type="radio" name="filter" id="f-hard" class="filter-radio">
+
+    <!-- filter buttons -->
+    <div class="filters">
+      <label for="f-all">All</label>
+      <label for="f-easy">Easy</label>
+      <label for="f-medium">Medium</label>
+      <label for="f-hard">Hard</label>
+    </div>
+
+    <div class="trail-grid">
+      <div class="trail easy">
+        <img src="images/trail-1.jpg" alt="Canyon Loop">
+        <div class="trail-text">
+          <span class="badge badge-easy">Easy</span>
+          <h3>Canyon Loop</h3>
+          <ul class="trail-info">
+            <li>&#128207; 5 km</li>
+            <li>&#9201; 2 hr</li>
+            <li>&#9968; 150 m</li>
+          </ul>
+          <p>A flat and shady walk along the canyon floor. Great for families and first-time hikers.</p>
+        </div>
+      </div>
+
+      <div class="trail easy">
+        <img src="images/trail-2.jpg" alt="Sunset Ridge">
+        <div class="trail-text">
+          <span class="badge badge-easy">Easy</span>
+          <h3>Sunset Ridge</h3>
+          <ul class="trail-info">
+            <li>&#128207; 4 km</li>
+            <li>&#9201; 2 hr</li>
+            <li>&#9968; 200 m</li>
+          </ul>
+          <p>A short climb to the best sunset view in the valley. Used on our Sunset hike.</p>
+        </div>
+      </div>
+
+      <div class="trail medium">
+        <img src="images/trail-3.jpg" alt="Pine Forest Trail">
+        <div class="trail-text">
+          <span class="badge badge-medium">Medium</span>
+          <h3>Pine Forest Trail</h3>
+          <ul class="trail-info">
+            <li>&#128207; 9 km</li>
+            <li>&#9201; 4 hr</li>
+            <li>&#9968; 400 m</li>
+          </ul>
+          <p>Through a quiet pine forest up to a lake. Used on our Half day hike.</p>
+        </div>
+      </div>
+
+      <div class="trail medium">
+        <img src="images/trail-4.jpg" alt="Waterfall Path">
+        <div class="trail-text">
+          <span class="badge badge-medium">Medium</span>
+          <h3>Waterfall Path</h3>
+          <ul class="trail-info">
+            <li>&#128207; 8 km</li>
+            <li>&#9201; 3.5 hr</li>
+            <li>&#9968; 350 m</li>
+          </ul>
+          <p>Rocky steps and wooden bridges lead to a 30 meter waterfall.</p>
+        </div>
+      </div>
+
+      <div class="trail hard">
+        <img src="images/trail-5.jpg" alt="Summit Trail">
+        <div class="trail-text">
+          <span class="badge badge-hard">Hard</span>
+          <h3>Summit Trail</h3>
+          <ul class="trail-info">
+            <li>&#128207; 18 km</li>
+            <li>&#9201; 8 hr</li>
+            <li>&#9968; 1,200 m</li>
+          </ul>
+          <p>Our biggest challenge, all the way to the top. Used on our Full day hike.</p>
+        </div>
+      </div>
+
+      <div class="trail hard">
+        <img src="images/trail-6.jpg" alt="Eagle Pass">
+        <div class="trail-text">
+          <span class="badge badge-hard">Hard</span>
+          <h3>Eagle Pass</h3>
+          <ul class="trail-info">
+            <li>&#128207; 15 km</li>
+            <li>&#9201; 7 hr</li>
+            <li>&#9968; 1,000 m</li>
+          </ul>
+          <p>A steep mountain pass with amazing views. For experienced hikers only.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMPARE TOURS TABLE ===== -->
+  <section class="compare">
+    <div class="container">
+      <h2 class="section-title">Compare Our Tours</h2>
+
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th>Sunset hike</th>
+              <th class="popular">Half day hike <span>Most popular</span></th>
+              <th>Full day hike</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Price</td>
+              <td>$40</td>
+              <td class="popular">$60</td>
+              <td>$100</td>
+            </tr>
+            <tr>
+              <td>Duration</td>
+              <td>2 hr</td>
+              <td class="popular">4 hr</td>
+              <td>8 hr</td>
+            </tr>
+            <tr>
+              <td>Difficulty</td>
+              <td>Easy</td>
+              <td class="popular">Medium</td>
+              <td>Hard</td>
+            </tr>
+            <tr>
+              <td>Professional guide</td>
+              <td>&#10003;</td>
+              <td class="popular">&#10003;</td>
+              <td>&#10003;</td>
+            </tr>
+            <tr>
+              <td>Snacks &amp; water</td>
+              <td>&#10003;</td>
+              <td class="popular">&#10003;</td>
+              <td>&#10003;</td>
+            </tr>
+            <tr>
+              <td>Hot lunch</td>
+              <td>&mdash;</td>
+              <td class="popular">&mdash;</td>
+              <td>&#10003;</td>
+            </tr>
+            <tr>
+              <td>Head torch</td>
+              <td>&#10003;</td>
+              <td class="popular">&mdash;</td>
+              <td>&#10003;</td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><a href="book-sunset-hike.html" class="btn-border-white">Book</a></td>
+              <td class="popular"><a href="book-half-day-hike.html" class="btn">Book</a></td>
+              <td><a href="book-full-day-hike.html" class="btn-border-white">Book</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PACKING LIST + FAQ ===== -->
+  <section class="help container">
+
+    <!-- packing checklist (click to tick) -->
+    <div class="packing">
+      <h2 class="section-title">What to Pack</h2>
+      <p class="packing-text">Tick the things you already have:</p>
+      <label class="check"><input type="checkbox"><span>Hiking boots</span></label>
+      <label class="check"><input type="checkbox"><span>Backpack (20&ndash;30 L)</span></label>
+      <label class="check"><input type="checkbox"><span>Water bottle (1.5 L)</span></label>
+      <label class="check"><input type="checkbox"><span>Rain jacket</span></label>
+      <label class="check"><input type="checkbox"><span>Sun cream and hat</span></label>
+      <label class="check"><input type="checkbox"><span>Warm layer</span></label>
+      <label class="check"><input type="checkbox"><span>Phone and power bank</span></label>
+      <label class="check"><input type="checkbox"><span>Personal medicine</span></label>
+    </div>
+
+    <!-- FAQ (opens and closes with <details>) -->
+    <div class="faq">
+      <h2 class="section-title">FAQ</h2>
+
+      <details>
+        <summary>Do I need hiking experience?</summary>
+        <p>No. Our Easy and Medium trails are great for beginners. For Hard trails we recommend some hiking experience.</p>
+      </details>
+
+      <details>
+        <summary>What happens if it rains?</summary>
+        <p>Light rain is part of the adventure! In bad weather we move your tour to another day or give you a full refund.</p>
+      </details>
+
+      <details>
+        <summary>Can children join?</summary>
+        <p>Yes, children from 8 years old can join Easy trails with a parent.</p>
+      </details>
+
+      <details>
+        <summary>Are dogs allowed?</summary>
+        <p>Dogs on a leash are welcome on the Canyon Loop and Pine Forest Trail.</p>
+      </details>
+
+      <details>
+        <summary>How do I cancel my booking?</summary>
+        <p>Contact us at least 24 hours before the tour and we will give you a full refund.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===== CALL TO ACTION ===== -->
+  <section class="cta">
+    <h2>Ready for your next adventure?</h2>
+    <p>Choose a tour, pick a date and we will see you on the trail.</p>
+    <a href="tours.html" class="btn">Book Now</a>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="logo">Trailz <span>Hiking Tours</span></a>
+        <p class="footer-text">I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+        <div class="footer-links">
+          <a href="tours.html">Tours</a>
+          <a href="trails.html">Trails</a>
+          <a href="news.html">News</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-links">
+          <a href="https://www.facebook.com">Facebook</a>
+          <a href="https://www.instagram.com">Instagram</a>
+        </div>
+        <div>
+          <a href="tours.html" class="btn">Book Now</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Refund Policy</a>
+          <a href="#">Accessibility statement</a>
+        </div>
+        <p>&copy; 2035 by Trailz.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
